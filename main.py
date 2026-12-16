@@ -10,8 +10,8 @@ ENTRY = 'ALERT: Balance $3.14. Purchase: $64 candle named "Financial Stability."
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as fh:
-        fh.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as handle:
+        handle.write(ENTRY)
     print(ENTRY)
 
 
